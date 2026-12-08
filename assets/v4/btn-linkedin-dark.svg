@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="56" viewBox="0 0 144 56" fill="none">
+<style>@font-face{font-family:'KT500';src:url(data:font/woff2;base64,d09GMk9UVE8AAAVQAAwAAAAACQQAAAUDAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYdjGhYbgggcSgZgAGwBNgIkAzAEBgWCaAcgGy4IEcW0h/hxkJOdmlOpVL7vVuYETpFSKCrbgvAyKR6Cudd3l0t+AdmS7kBNIVmUKCvkNEk5I6Ym1GxzH25+G8L2by2VPP4Zn7oaoqc2JyY+gYFr/wOsfx84prqIpmgc4MCieSJdFK2jYRbgANf4sM9+S6qiKpIEhS+yy9qJvHnQJ5NCCn9Bri/r+UAW2G1Ua0am7ZM0UxjTYnRarKztp6cfwmTMC9ObWo8+5XSA+Zhhez60+zRjkMJxKeIW33A0HhrFgkIKDiueXt95JGHBvlyYncvKaOxQ288Y2o4RazbryQ3LhQtjVtuWLZtzFvc7Nbi6RMSuA+2/mmyD2/htPXwxjHEiS5Nm7Tr1xAlswyZJWDKJLEmXn6UN6V6JdGu6Td05uod1j/2rBCqvcBr5Wy4Jy9Ata/uSVQZyAwejL5tjU6NUAI4auYLJtC0Cg+8g4PA4D5RgZXGF051e78AeSnT6mrAHfa7on9GhvYtm2sRNWsd19RHtBYdBfRCn4ROMvustcSlw1QPUwNVDcZ0qwFsA878N/I/xI4AvvVGDKi2CoCuBJmgV/EzMPgIUwFHawmtAqA89jD0GGoAUrAG0CkDzL1iBwyCwD/6gHKBDBdBhiVRIPSCUVTu245dYig9he/TPaCELWtU/vCF2Ax4DWIPBT2C9oIVH+GJCzhBFgKAOoEgMPgY3hfdW4PAhBy2FTsQCOhsEvQo0TUcB/SKAfsdZcuFnINQf6BVvheF8LPoXD8BGEFgFP1HIxdQolMDyFU7fXy4cwAujMQxvotPQrP6AqWBAM3Dw/SX+61H/QBlrDO/DS8/C2wLe6Xy2BkQNdPZBvYCGl/reB6Fk942a0SVhKpplWnajmfh//3Et3H8Sx2uA+x3eSIDEsObkdMnOXf5N7gIO3i84mYErx81itTh4mCv6yne9dSTblXUkQ7N2LJrVVzS9N90A2IS6PzAdBCbDtxlARQICNRzN5bWNc8AbKBOTyQ1CfYfygYIbmyhfqPecjBtcvYWWgcP/f5E4ohJoVPwlmOhrlH72HiBrx2GiAU8E7jdpm1zbegiASPI7sAI/9H9YILUkrD8JpZk+baBVsV3t++tq/OOaIJPRcWtU5eljwRePhcBYKPaPoH3UWO/NMwljgBTCQAiM2JNPd7u5c5ApH+fs20xR4Cuo+rBk3WaCjKkMe2Pzx0oMSVf0+O4GwkBD7N8i31+QBv2RJVIKKcZwRRgI8wGxhdMo6e+EnBgRWBKpqiXQ6qTC8NO2Y4saJLo+QPVhRlWbGv8wTntar+LHrkT+8Tsvz+saVkzUFRb5tvcfdA2wJ9jWVvmeJ66jsS4Vv8F2jHrN38IWgUSDObIYiXpPTzMjkixtadNpyZoN21vluwKGLgLKvoL3D7jP5S5xsQv3hrDcX6DYWO08+01E5X/RCAZ/jxw4FeNfVc8ZuvsfazFIYTQSBIIItZcYEAztqXeNIZZIrbps19bxG/ZfbLbu3iL17Ft52Dn1RiKVyVhzavaw3RmPcRcbw8BzsqhgqP1QEJb0CtKEt4LGHc7hwiZoXXji+jpL/mMNdph5WK1ZscouVr5ceYrFGrRqSRoPts1uiVWsXlY71i1ZIBCr49jdZNUOKxvMiS5Lkn9Qhy39lqxw2DTHqlC23FWswgqm1XZZ5hTJl6dgJBYpk6zQb0DXcAXVslmAYSvTa2HNjm2xY3cURmWLsetbXAoAAA==) format('woff2')}.T500{font-family:'KT500',-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif;font-kerning:normal}
+
+.fu{animation:fu 1.2s cubic-bezier(.16,1,.3,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(28px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.fi{animation:fi 1.6s ease both}@keyframes fi{from{opacity:0}to{opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .8s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.draw{animation:draw 2.6s cubic-bezier(.65,0,.35,1) both}@keyframes draw{to{stroke-dashoffset:0}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.slide{animation:slide 1.4s cubic-bezier(.16,1,.3,1) both}@keyframes slide{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="144" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#8e8e93"/><stop offset=".35" stop-color="#f5f5f7"/><stop offset=".5" stop-color="#f5f5f7"/><stop offset=".65" stop-color="#f5f5f7"/><stop offset="1" stop-color="#8e8e93"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="288 0" dur="14s" repeatCount="indefinite"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.55"/></filter>
+</defs>
+<rect x="4.5" y="4.5" width="135" height="47" rx="23.5" stroke="#2997ff"/><text x="72.0" y="34" class="T500" font-size="17" fill="#2997ff" text-anchor="middle" letter-spacing="0.00" >LinkedIn  ›</text></svg>
