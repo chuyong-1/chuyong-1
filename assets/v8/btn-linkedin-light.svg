@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="56" viewBox="0 0 144 56" fill="none">
+<style>@font-face{font-family:'KT500';src:url(data:font/woff2;base64,d09GMk9UVE8AAAVMAAwAAAAACQQAAAUBAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYdjGhYbgggcSgZgAGwBNgIkAzAEBgWCaAcgGy4IEcW0h/hRGDc7Uak08ea9rExEiOI6rqIydw76trN4KNb4vd3bL67VGnhyzRo1Xohk67RCCSSG6dR/9+HmtyFs/9ZSyeOf8amrIXpqc2LiExi49j/A+veBY6qLaIrGAQ4smifSRdE6GmYBDnCND/vst6QqqiJJUPgiu6ydyJsHfTIppPAX5Pqyng9kgd1GtWZk2j5JM4UxLUanxcrafnr6IUzGvDC9qfXoU04HmI8ZtudDu08zBikclyJu8Q1H46FRLCik4LDi6fWdRxIW7MuF2bmsjMYOtf2Moe0YsWazntywXLgwZrVt2bI5Z3G/U4OrS0TsOtD+q8k2uI3f1sMXwxiHsjRp1q5TT5zANmyShCWTyJJ0+Tk2pHsl0q3pNnXn6B7WPfavEqi8wmnkb7kkLEO3rO1LVhnIDRyMvmyOTY1SAThq5Aom07YIDL6DgMPjPFCClcUVTnd6vQN7KNHpa8Ie9Lmif0aH9i6aaRM3aR3X1Ue0FxwG9UGchk8w+q63xKXAVQ9QA1cPxXWqAG8BzP828D/GjwC+9EYNqrQIgq4EmqBV8DMx9QhQAEdpC68BoT70MPYYaABSsAbQKgDNv2AFDoPAPviDcoAOFUCHJVIh9YBQVu3Yjl9iKT6E7dE/o4UsaFX/8IbYDXgMYA0GP4H1ghYe4YsJOUMUAYI6gCIx+BjcFN5bgcOHHLQUOhEL6GwQ9CrQNB0F9IsA+h1nyYWfgVB/oFe8FYbzsehfPAAbQWAV/EQhF1OjUALLVzh9f7lwAC+MxjC8iU5Ds/oDpoIBzcDB95f4r0f9A2WsMbwPLz0Lbwt4p/PZGhA10NkH9QIaXup7H4SS3TdqRpeEqWiWadmNZuL//ce1cP9JHK8B7nd4IwESw5qT0yU7d/k3uQs4eL/gZAauHDeL1eLgYa7oK9/1Vst2ZbUMzdqxaFZf0fTedANgE+r+wHQQmAzfZgAVCQjUcDSX1zbOAW+gTEwmNwj1HcoHCm5sonyh3nMybnD1FloGDv//ReKISqBR8Zdgoq9R+tl7gKwdh4kGPBG436Rtcm3rIQAiye/ACvzQ/2GB1JKw/iSUZvq0gVbFdrXvr6vxj2uCTEYHrVGVpw8HXzwcAsOheG8QPwwZ670ZEoYBKYQ+ITBoWz7d1ebOQaa8n7NvM0WBr6Dq3ZJ1mwkypjLgjc0fK9EvtQpf/dKvT0Ps3iLfXZAG3ZElUgopxkBF6BPmA2IPnEZJf6+QE4MCSyJVtQR69EqF4YdtxxY1SPR2AaoPM6R6UuMfnJ6jehXfdiXyt595eV5vw4qJaol823v3uwbYE9bXy/c8cRaNdan4DbZj1Cv+FtYJJBpMk8VI1HtymkmRZGldm05L1mzYXi/fFTB0EVD2Fbx7wH0ud4mLXbg3hOX+AsXqUh3OjFX+F41g8KcdOBX+nnvwmVvdv1oMUhiNBIEgQj0XMSAY2lPvGkYskVp12a6t4zfsv8zW3Vuknn0pDzun3kikMhlrjswetjvjMe5gw+jzjCwqGGo/FIR5vYI06rWgcY1zuLAJepx64vp6zfuPNdhh5mG1ZsUqu1j5cuUpFmvQqiVpPNg2uyVWsXpZ7Vi3ZIFArI5jd5NVO6xsMCe6LEn+QR229FuywmHTHKtC2XJXsQormFbbZZlTJF+egpFYpEyyQr8BXcMVVMtmAYatTK+FNTu2xY7dURiVLcbObvET) format('woff2')}.T500{font-family:'KT500',-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif;font-kerning:normal}
+
+.fu{animation:fu 1.2s cubic-bezier(.16,1,.3,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(28px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.fi{animation:fi 1.6s ease both}@keyframes fi{from{opacity:0}to{opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .8s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.draw{animation:draw 2.6s cubic-bezier(.65,0,.35,1) both}@keyframes draw{to{stroke-dashoffset:0}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.slide{animation:slide 1.4s cubic-bezier(.16,1,.3,1) both}@keyframes slide{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="144" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#6e6e73"/><stop offset=".35" stop-color="#1d1d1f"/><stop offset=".5" stop-color="#1d1d1f"/><stop offset=".65" stop-color="#1d1d1f"/><stop offset="1" stop-color="#6e6e73"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="288 0" dur="14s" repeatCount="indefinite"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.16"/></filter>
+</defs>
+<rect x="4.5" y="4.5" width="135" height="47" rx="23.5" stroke="#0071e3"/><text x="72.0" y="34" class="T500" font-size="17" fill="#0071e3" text-anchor="middle" letter-spacing="0.00" >LinkedIn  ›</text></svg>
