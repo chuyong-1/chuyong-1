@@ -1,28 +1,25 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Kwok Wai Taifa — AI Engineer. Multi-agent. Safe to ship."></picture></p>
-<p align="center"><a href="https://chuyong-1.github.io">Portfolio ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/kwok-wai-taifa-242078387/">LinkedIn ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/chuyong-1?tab=repositories">All projects ›</a></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Kwok Wai Taifa — AI Engineer."></picture></p>
+<p align="center"><a href="https://chuyong-1.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Visit portfolio"></picture></a><a href="https://www.linkedin.com/in/kwok-wai-taifa-242078387/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a><a href="https://github.com/chuyong-1?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repos-dark.svg"><img src="assets/btn-repos-light.svg" alt="All projects"></picture></a></p>
 <br>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About: AI Software Engineer Intern at FreighAI; previously Banao Technologies (AXON); B.Tech CSE AI & ML, Manipal University Jaipur; boxer."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="34 tok/s offline · 1,000+ applications ranked · 100% policy compliance · 200+ club members"></picture></p>
 <br>
-<h3 align="center">Experience</h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" width="100%" alt="Experience timeline"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About: AI Software Engineer Intern at FreighAI; previously Banao Technologies (AXON); B.Tech CSE AI & ML, Manipal University Jaipur, CGPA 8.5; boxer."></picture></p>
 <br>
-<h3 align="center">Selected work</h3>
-<p align="center">
-<a href="https://github.com/chuyong-1/Jarvis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarvis-dark.svg"><img src="assets/card-jarvis-light.svg" width="49%" alt="Jarvis"></picture></a>
-<a href="https://github.com/chuyong-1/AI-Growth-Agentic-Commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-growth-dark.svg"><img src="assets/card-ai-growth-light.svg" width="49%" alt="AI-Growth"></picture></a>
-<a href="https://github.com/chuyong-1/Deep_intelligence_app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-verity-dark.svg"><img src="assets/card-verity-light.svg" width="49%" alt="Verity"></picture></a>
-<a href="https://github.com/chuyong-1/hiring-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hiring-agent-dark.svg"><img src="assets/card-hiring-agent-light.svg" width="49%" alt="Hiring Agent"></picture></a>
-<a href="https://github.com/chuyong-1/Ocr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pixelscribe-dark.svg"><img src="assets/card-pixelscribe-light.svg" width="49%" alt="PixelScribe"></picture></a>
-<a href="https://github.com/chuyong-1/ads"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fund-monitor-dark.svg"><img src="assets/card-fund-monitor-light.svg" width="49%" alt="Fund Integrity Monitor"></picture></a>
-</p>
-<p align="center"><sub>Also: <a href="https://github.com/chuyong-1/multi-agent-debate-langgraph">Multi-agent debate</a> · <a href="https://github.com/chuyong-1/Social-to-Lead-Agentic-Workflow">Social-to-lead agent</a> · <a href="https://github.com/chuyong-1/Voice-Controlled-Local-AI-Agent">Voice-controlled local agent</a></sub></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" width="100%" alt="Journey timeline"></picture></p>
 <br>
-<h3 align="center">Stack</h3>
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img src="assets/h-work-light.svg" width="100%" alt="Selected work"></picture></p>
+<p align="center"><a href="https://github.com/chuyong-1/Jarvis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarvis-dark.svg"><img src="assets/card-jarvis-light.svg" width="50%" alt="Jarvis"></picture></a><a href="https://github.com/chuyong-1/AI-Growth-Agentic-Commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-growth-dark.svg"><img src="assets/card-ai-growth-light.svg" width="50%" alt="AI-Growth"></picture></a></p>
+<p align="center"><a href="https://github.com/chuyong-1/Deep_intelligence_app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-verity-dark.svg"><img src="assets/card-verity-light.svg" width="50%" alt="Verity"></picture></a><a href="https://github.com/chuyong-1/hiring-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hiring-agent-dark.svg"><img src="assets/card-hiring-agent-light.svg" width="50%" alt="Hiring Agent"></picture></a></p>
+<p align="center"><a href="https://github.com/chuyong-1/Ocr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pixelscribe-dark.svg"><img src="assets/card-pixelscribe-light.svg" width="50%" alt="PixelScribe"></picture></a><a href="https://github.com/chuyong-1/ads"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fund-monitor-dark.svg"><img src="assets/card-fund-monitor-light.svg" width="50%" alt="Fund Integrity Monitor"></picture></a></p>
+<p align="center"><sub>Also &nbsp;·&nbsp; <a href="https://github.com/chuyong-1/multi-agent-debate-langgraph">Multi-agent debate</a> &nbsp;·&nbsp; <a href="https://github.com/chuyong-1/Social-to-Lead-Agentic-Workflow">Social-to-lead agent</a> &nbsp;·&nbsp; <a href="https://github.com/chuyong-1/Voice-Controlled-Local-AI-Agent">Voice-controlled local agent</a></sub></p>
 <br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" width="100%" alt="The stack"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="LangGraph, LangChain, Claude API, OpenAI, Gemini, Ollama, llama.cpp, MCP, PyTorch, Hugging Face, FAISS, Python, FastAPI, Django, PostgreSQL, Neo4j, Redis, Docker, AWS and more"></picture></p>
+<br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" width="100%" alt="Activity"></picture></p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chuyong-1/chuyong-1/output/github-snake-dark.svg" />
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/chuyong-1/chuyong-1/output/github-snake.svg" />
+  <img width="100%" alt="Contribution graph" src="https://raw.githubusercontent.com/chuyong-1/chuyong-1/output/github-snake.svg" />
 </picture>
-<br>
-<p align="center"><a href="https://chuyong-1.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let’s build something."></picture></a></p>
+<br><br>
+<p align="center"><a href="https://chuyong-1.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let’s build something great — chuyong-1.github.io"></picture></a></p>
