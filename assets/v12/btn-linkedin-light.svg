@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="56" viewBox="0 0 144 56" fill="none">
+<style>@font-face{font-family:'KT500';src:url(data:font/woff2;base64,d09GMk9UVE8AAAVUAAwAAAAACQQAAAUJAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYdjGhYbgggcSgZgAGwBNgIkAzAEBgWCaAcgGy4IEcW0h/hR2JSth3NycvLNd6dmptZ4zKPp8Gqs9bTiTlYEwdr/Zvf2iyl4tSaWSCpZo8aXEK94JSRKs1BJdG//7h83KyH87q+lkpc9Y6mrBbFTmxMTn8DAtQH+178PHFNdRFM0DnBg0TyRLorW0TALcIBrfNhnvyVVURVJgsIX2WXtRN48GFMQQwx/Qa4v6/lAFthtVOsmQd8n6uYwQY8x6LGSvp+RfgiTMC/MaG49+pTTAeZjhu350O7TTUEyw6WIW3zD0XholBAUYnBY8fT6ziMJC/blwuxcVkZjh9p+xtB2jFizWU9uWC5cGLPatmzZnLO436nB1SUidh1o/9VkG9zGb+vhixEEdsrSpFm7Tj1xgrBhkygsBZEkSZefY0O8VyTDmmHTcI7hYcNj/8qByiucJvaWS8QydEv6vmSVSm5gYPJlM2xq5ArAUROTMZm2RaD6DgIGj7NACVYWkxnd6fUO7KFEp68Je9Dniv4ZHfq7qNEmbtI6riuP6C84VOVBnIZPMPqut/ilwBQPUANTDsV1qgBvAbR/G/gfY0cAW3qjBhVaBE5XAk3QKvgFPvEIUABHaQuvAa489DD2qDQAKVgDaOWA2i9YgcPAsQ/+oBygQznQYYlUSD3A5VU7tuOXWIoPYXv0z2ghC1qVP7whdhWPAazB4CewntPCI2wxIWeIIoBTB1AkBh+Dm9x7KzD4kIGeQidiAZ0NnF4FmqajgH7hQL/jLLnwM+DKD/SKt0I9H4v+xQOwEThWwU8UcjE1cjmwfIXT95cLB/DCaAzDm+g01JQfMBVU1ICB7y/xX4/yB0pYo74PLz0Lb3N4p/PZGuA10NkH9RwaXup7H7ic3TfqJpeIqahJtOxGN7P//mN6uP8khtcA8zu8kQCJYd3J6JKdu/ybzAUMvF8w0oDJx81itTh4mCv6yne91RF2yzpSQE0/FjXlFd3oTVcBm9DwB6YDx2T4NgOoiEOghqFWXts4A7yBMjGZ3MCVdygfKLixifK5cs/JuMGUW2gZGPz/F4kjyoFG2V+Cib5G8WfvAZJ+HCaqeCIwv1nfZPrWQwBEkt+BFfih/8MCqSdh/Uko3fxpA62y7WrfX1fjH9cEmY12tEZVnh7W93aw/+ngwP+T/Xh7wFTvTRExCEgh9AiBfpvlMxxt7hwU5Ftz9m1BVuArqLq5ZN0WOBlT6fPG5o+V6JU6Cq980qtHQ2zfIt9eQIP2SImUQorRVxF6hPmA2AWnUdLfLeREv8CSSFUtgS7dUmF4e9uxRQ0S3W2A6sMMqK7t8Q9G1656FW92JfKL9/kxr7tRTFSHyLc9eaprQHjC6mr5nic2ogldKn6D7Rh1lb2FVRyJBpMkMRKNzp9mXCRJWtWm05I1G7ZXy3cDDF0ElH2F3j7Q5z72rre93hvCcn+BYnkh/+2ZiMq/XOoFPzoDp8LPfZc1obv9sRaDZDQSBIIIdR3EgKC2p941iFgithqyXVsPNuxfZuvuLdLofnmEc+p7IpVbCc0us4ftzngCxwmD6HGRJKoPaj8UhFm9gjTsmqBxjHO4sAm67PXE9XWb9Z/QYIfGw2rNilV2sfLlylMs1qBVS9J4sG12S6xi9bLasW7JAoFYHcfuJqt2WNlgTnRZkvyDOmzpt2SFw6Y5VoWy5a5iFVYwrbbLMqdIvjwFI7FImWSFfgO6hiuols0CDFuZXgtrdmyLHbujMCpZjG3c4j0=) format('woff2')}.T500{font-family:'KT500',-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif;font-kerning:normal}
+
+.fu{animation:fu 1.2s cubic-bezier(.16,1,.3,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(28px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.fi{animation:fi 1.6s ease both}@keyframes fi{from{opacity:0}to{opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .8s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.draw{animation:draw 2.6s cubic-bezier(.65,0,.35,1) both}@keyframes draw{to{stroke-dashoffset:0}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.slide{animation:slide 1.4s cubic-bezier(.16,1,.3,1) both}@keyframes slide{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="144" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#6e6e73"/><stop offset=".35" stop-color="#1d1d1f"/><stop offset=".5" stop-color="#1d1d1f"/><stop offset=".65" stop-color="#1d1d1f"/><stop offset="1" stop-color="#6e6e73"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="288 0" dur="14s" repeatCount="indefinite"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.16"/></filter>
+</defs>
+<rect x="4.5" y="4.5" width="135" height="47" rx="23.5" stroke="#0071e3"/><text x="72.0" y="34" class="T500" font-size="17" fill="#0071e3" text-anchor="middle" letter-spacing="0.00" >LinkedIn  ›</text></svg>
