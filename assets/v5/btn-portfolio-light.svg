@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184" height="56" viewBox="0 0 184 56" fill="none">
+<style>@font-face{font-family:'KT500';src:url(data:font/woff2;base64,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) format('woff2')}.T500{font-family:'KT500',-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif;font-kerning:normal}
+
+.fu{animation:fu 1.2s cubic-bezier(.16,1,.3,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(28px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.fi{animation:fi 1.6s ease both}@keyframes fi{from{opacity:0}to{opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .8s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.draw{animation:draw 2.6s cubic-bezier(.65,0,.35,1) both}@keyframes draw{to{stroke-dashoffset:0}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.slide{animation:slide 1.4s cubic-bezier(.16,1,.3,1) both}@keyframes slide{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="184" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#6e6e73"/><stop offset=".35" stop-color="#1d1d1f"/><stop offset=".5" stop-color="#1d1d1f"/><stop offset=".65" stop-color="#1d1d1f"/><stop offset="1" stop-color="#6e6e73"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="368 0" dur="14s" repeatCount="indefinite"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.16"/></filter>
+</defs>
+<rect x="4" y="4" width="176" height="48" rx="24" fill="#0071e3"/><text x="92.0" y="34" class="T500" font-size="17" fill="#ffffff" text-anchor="middle" letter-spacing="0.00" >Visit portfolio  ›</text></svg>
